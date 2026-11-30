@@ -1,17 +1,17 @@
 {
   "meta": {
-  "generatedAt": "2026-11-29T23:37:50.612Z",
-  "generatedAtCst": "2026-11-30 07:37",
+  "generatedAt": "2026-11-30T05:44:45.227Z",
+  "generatedAtCst": "2026-11-30 13:44",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
-    "fair": 7,
+    "fair": 6,
     "job": 1932,
     "internship": 94
   },
-  "total": 2033
+  "total": 2032
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
@@ -2040,7 +2040,6 @@
     {"id":"job:6e356694f7d14db9bae2e02608165f21","kind":"job","subtype":"招聘","title":"贵州航天凯山石油仪器有限公司2026届-2027届校园招聘简章","company":"贵州航天凯山石油仪器有限公司","startMs":1795788230000,"endMs":1811347200000,"publishedMs":1795788230000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6e356694f7d14db9bae2e02608165f21","tags":["国企/事业单位","校招"],"firstSeen":"2026-11-27T15:58:26.054Z"},
     {"id":"job:ccd2e37b66a644aabdb296e61ce054de","kind":"job","subtype":"招聘","title":"中国供销粮油有限公司2027年校园招聘","company":"中国供销粮油有限公司","startMs":1795788288000,"endMs":1811347200000,"publishedMs":1795788288000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=ccd2e37b66a644aabdb296e61ce054de","tags":[],"firstSeen":"2026-11-27T15:58:26.054Z"},
     {"id":"job:6c0419f7d6994f1dbca374d94b672ef0","kind":"job","subtype":"招聘","title":"江西省水利投资集团有限公司2027年校园招聘（第一批次）公告","company":"江西省水利投资集团有限公司","startMs":1795788398000,"endMs":1796659200000,"publishedMs":1795788398000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6c0419f7d6994f1dbca374d94b672ef0","tags":[],"firstSeen":"2026-11-27T15:58:26.054Z"},
-    {"id":"fair:e20a75fba3a84f118110420b2dd9bceb","kind":"fair","subtype":"宣讲会","title":"和田地区2026年招才引智宣介会","company":"北京大学学生就业指导服务中心","startMs":1796004000000,"endMs":1796011200000,"publishedMs":null,"location":"新太阳学生中心229室","nature":"","scale":"","positions":0,"functions":[],"cohort":2026,"city":"北京","views":172,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=e20a75fba3a84f118110420b2dd9bceb","tags":["教育/科研"],"firstSeen":"2026-11-28T00:57:40.115Z"},
     {"id":"fair:07651554df7e491fb98f8eac77d1c659","kind":"fair","subtype":"宣讲会","title":"【已取消】高顿教育2027年校园招聘宣讲会","company":"上海新高顿教育培训有限公司","startMs":1796018400000,"endMs":1796025600000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"上海","views":119,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=07651554df7e491fb98f8eac77d1c659","tags":["教育/科研","宣讲"],"firstSeen":"2026-11-28T00:57:40.115Z"},
     {"id":"fair:c632f607d26f4a2da8f2c8f818f6ba88","kind":"fair","subtype":"宣讲会","title":"河北高速公路集团有限公司 2027届校园招聘宣讲会","company":"北京网聘咨询有限公司","startMs":1796036400000,"endMs":1796043600000,"publishedMs":null,"location":"英杰交流中心第四会议室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"北京","views":67,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=c632f607d26f4a2da8f2c8f818f6ba88","tags":["咨询/专业服务","校招","宣讲"],"firstSeen":"2026-11-28T00:57:40.115Z"},
     {"id":"fair:a3834e0eec3c43caabab1e8d4c49dabe","kind":"fair","subtype":"宣讲会","title":"银行间市场清算所股份有限公司2027年校园招聘","company":"银行间市场清算所股份有限公司","startMs":1796104800000,"endMs":1796112000000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":218,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=a3834e0eec3c43caabab1e8d4c49dabe","tags":["金融/银行"],"firstSeen":"2026-11-25T01:50:22.879Z"},
