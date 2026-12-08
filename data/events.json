@@ -1,17 +1,17 @@
 {
   "meta": {
-  "generatedAt": "2026-12-07T18:11:37.784Z",
-  "generatedAtCst": "2026-12-08 02:11",
+  "generatedAt": "2026-12-08T09:27:29.214Z",
+  "generatedAtCst": "2026-12-08 17:27",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
-    "fair": 4,
+    "fair": 2,
     "job": 1992,
     "internship": 98
   },
-  "total": 2094
+  "total": 2092
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
@@ -2104,8 +2104,6 @@
     {"id":"job:7a755fab86624da8b2a4a68ef2588b54","kind":"job","subtype":"招聘","title":"中材锂膜有限公司2027年校园招聘","company":"中材锂膜有限公司","startMs":1796505324000,"endMs":1812211200000,"publishedMs":1796505324000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=7a755fab86624da8b2a4a68ef2588b54","tags":[],"firstSeen":"2026-12-05T23:43:50.504Z"},
     {"id":"job:6b438c94469a47af8a21ededc3824986","kind":"job","subtype":"招聘","title":"杭州科技职业技术学院2026年人才引进公告","company":"杭州科技职业技术学院","startMs":1796505493000,"endMs":1812211200000,"publishedMs":1796505493000,"location":"","nature":"高等教育单位","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"杭州","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6b438c94469a47af8a21ededc3824986","tags":["教育/科研"],"firstSeen":"2026-12-05T23:43:50.504Z"},
     {"id":"job:50f487460e024a13b3ff3083bdb2e1fa","kind":"job","subtype":"招聘","title":"南昌大学物理与材料学院2026年高层次人才招聘公告","company":"南昌大学物理与材料学院","startMs":1796505606000,"endMs":1812211200000,"publishedMs":1796505606000,"location":"","nature":"高等教育单位","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=50f487460e024a13b3ff3083bdb2e1fa","tags":["教育/科研"],"firstSeen":"2026-12-05T23:43:50.504Z"},
-    {"id":"fair:8f5a3dd632e142dd828a3b9a2e0dd6aa","kind":"fair","subtype":"宣讲会","title":"惠州市“十万人才大招引”专项行动之“校园惠州日”（北京大学）专场活动","company":"博汇人力资源服务（北京）有限公司","startMs":1796709600000,"endMs":1796716800000,"publishedMs":null,"location":"英杰阳光厅","nature":"","scale":"","positions":0,"functions":[],"cohort":null,"city":"北京","views":1100,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=8f5a3dd632e142dd828a3b9a2e0dd6aa","tags":["教育/科研","咨询/专业服务"],"firstSeen":"2026-11-14T06:42:30.892Z"},
-    {"id":"fair:a7210b9e8c8b47bdba1df31fe4b143a9","kind":"fair","subtype":"宣讲会","title":"扬州大学附属医院2027年高层次人才招聘宣讲会-北京大学站","company":"扬州大学附属医院（扬州市第一人民医院）","startMs":1796709600000,"endMs":1796716800000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"北京","views":176,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=a7210b9e8c8b47bdba1df31fe4b143a9","tags":["教育/科研","医疗/生物","宣讲"],"firstSeen":"2026-12-02T14:47:51.144Z"},
     {"id":"fair:1865ef3f695342529191f3a69939d110","kind":"fair","subtype":"宣讲会","title":"福建省人才政策宣讲会","company":"北京大学学生就业指导服务中心","startMs":1796868000000,"endMs":1796875200000,"publishedMs":null,"location":"百周年纪念讲堂李莹厅","nature":"","scale":"","positions":0,"functions":[],"cohort":null,"city":"北京","views":31,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=1865ef3f695342529191f3a69939d110","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-06T23:50:08.267Z"},
     {"id":"fair:28d374d300a841629057c2c7e6f39e28","kind":"fair","subtype":"宣讲会","title":"华南师范大学附属中学2027年度校园宣讲","company":"华南师范大学附属中学","startMs":1797559200000,"endMs":1797568200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":131,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=28d374d300a841629057c2c7e6f39e28","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-05T00:31:32.179Z"}
   ]
