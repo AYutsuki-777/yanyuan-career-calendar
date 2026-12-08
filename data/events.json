@@ -1,21 +1,20 @@
 {
   "meta": {
-  "generatedAt": "2026-12-08T09:27:29.214Z",
-  "generatedAtCst": "2026-12-08 17:27",
+  "generatedAt": "2026-12-08T22:56:51.227Z",
+  "generatedAtCst": "2026-12-09 06:56",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
-    "fair": 2,
+    "fair": 4,
     "job": 1992,
-    "internship": 98
+    "internship": 97
   },
-  "total": 2092
+  "total": 2093
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
-    {"id":"job:6053b902097b41f1ac0b4b99c9720b34","kind":"internship","subtype":"实习","title":"广州市城市规划设计有限公司2026年实习生招聘","company":"广州市城市规划设计有限公司","startMs":1781487555000,"endMs":1796745600000,"publishedMs":1781487555000,"location":"","nature":"国有企业","scale":"200人-500人","positions":1,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6053b902097b41f1ac0b4b99c9720b34","tags":["实习"],"functions":[],"cohort":2026,"city":"广州"},
     {"id":"job:e648125fcade4ce19b952e6dfb1aa549","kind":"internship","subtype":"实习","title":"上海盘京投资管理中心（有限合伙）2026实习生招聘","company":"上海盘京投资管理中心（有限合伙）","startMs":1781531700000,"endMs":1798646400000,"publishedMs":1781531700000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=e648125fcade4ce19b952e6dfb1aa549","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"上海"},
     {"id":"job:2e083fe69b65497c97aeb389c815ab09","kind":"internship","subtype":"实习","title":"国投证券2027年“扬帆实习生”专项招聘","company":"国投证券股份有限公司","startMs":1781658750000,"endMs":1797091200000,"publishedMs":1781658750000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":30,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=2e083fe69b65497c97aeb389c815ab09","tags":["金融/银行","实习"],"functions":[],"cohort":2027,"city":""},
     {"id":"job:88d4275a015140c5bd98078596a626ac","kind":"internship","subtype":"实习","title":"万境千寻（北京）科技有限公司2026年校园招聘","company":"万境千寻（北京）科技有限公司","startMs":1781658761000,"endMs":1798646400000,"publishedMs":1781658761000,"location":"","nature":"其他企业(含民营企业等)","scale":"100人-200人","positions":23,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=88d4275a015140c5bd98078596a626ac","tags":[],"functions":[],"cohort":2026,"city":"北京"},
@@ -2104,7 +2103,9 @@
     {"id":"job:7a755fab86624da8b2a4a68ef2588b54","kind":"job","subtype":"招聘","title":"中材锂膜有限公司2027年校园招聘","company":"中材锂膜有限公司","startMs":1796505324000,"endMs":1812211200000,"publishedMs":1796505324000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=7a755fab86624da8b2a4a68ef2588b54","tags":[],"firstSeen":"2026-12-05T23:43:50.504Z"},
     {"id":"job:6b438c94469a47af8a21ededc3824986","kind":"job","subtype":"招聘","title":"杭州科技职业技术学院2026年人才引进公告","company":"杭州科技职业技术学院","startMs":1796505493000,"endMs":1812211200000,"publishedMs":1796505493000,"location":"","nature":"高等教育单位","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"杭州","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6b438c94469a47af8a21ededc3824986","tags":["教育/科研"],"firstSeen":"2026-12-05T23:43:50.504Z"},
     {"id":"job:50f487460e024a13b3ff3083bdb2e1fa","kind":"job","subtype":"招聘","title":"南昌大学物理与材料学院2026年高层次人才招聘公告","company":"南昌大学物理与材料学院","startMs":1796505606000,"endMs":1812211200000,"publishedMs":1796505606000,"location":"","nature":"高等教育单位","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=50f487460e024a13b3ff3083bdb2e1fa","tags":["教育/科研"],"firstSeen":"2026-12-05T23:43:50.504Z"},
-    {"id":"fair:1865ef3f695342529191f3a69939d110","kind":"fair","subtype":"宣讲会","title":"福建省人才政策宣讲会","company":"北京大学学生就业指导服务中心","startMs":1796868000000,"endMs":1796875200000,"publishedMs":null,"location":"百周年纪念讲堂李莹厅","nature":"","scale":"","positions":0,"functions":[],"cohort":null,"city":"北京","views":31,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=1865ef3f695342529191f3a69939d110","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-06T23:50:08.267Z"},
-    {"id":"fair:28d374d300a841629057c2c7e6f39e28","kind":"fair","subtype":"宣讲会","title":"华南师范大学附属中学2027年度校园宣讲","company":"华南师范大学附属中学","startMs":1797559200000,"endMs":1797568200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":131,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=28d374d300a841629057c2c7e6f39e28","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-05T00:31:32.179Z"}
+    {"id":"fair:1865ef3f695342529191f3a69939d110","kind":"fair","subtype":"宣讲会","title":"福建省人才政策宣讲会","company":"北京大学学生就业指导服务中心","startMs":1796868000000,"endMs":1796875200000,"publishedMs":null,"location":"百周年纪念讲堂李莹厅","nature":"","scale":"","positions":0,"functions":[],"cohort":null,"city":"北京","views":118,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=1865ef3f695342529191f3a69939d110","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-06T23:50:08.267Z"},
+    {"id":"fair:ed85ac70976447beac2a0e22c010a0ce","kind":"fair","subtype":"宣讲会","title":"国家外汇管理局中央外汇业务中心2027年度应届生校园宣讲会","company":"前锦网络信息技术（上海）有限公司北京分公司","startMs":1796900400000,"endMs":1796907600000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"北京","views":79,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=ed85ac70976447beac2a0e22c010a0ce","tags":["互联网/科技","宣讲"],"firstSeen":"2026-12-08T22:56:51.227Z"},
+    {"id":"fair:34efe7e3f98b4df2b16e4092812a860a","kind":"fair","subtype":"宣讲会","title":"中国国际问题研究院招聘宣讲","company":"北京大学学生就业指导服务中心","startMs":1797314400000,"endMs":1797321600000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":null,"city":"北京","views":18,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=34efe7e3f98b4df2b16e4092812a860a","tags":["国企/事业单位","教育/科研","宣讲"],"firstSeen":"2026-12-08T22:56:51.227Z"},
+    {"id":"fair:28d374d300a841629057c2c7e6f39e28","kind":"fair","subtype":"宣讲会","title":"华南师范大学附属中学2027年度校园宣讲","company":"华南师范大学附属中学","startMs":1797559200000,"endMs":1797568200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":214,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=28d374d300a841629057c2c7e6f39e28","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-05T00:31:32.179Z"}
   ]
 }
