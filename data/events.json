@@ -1,17 +1,17 @@
 {
   "meta": {
-  "generatedAt": "2026-12-13T20:46:30.362Z",
-  "generatedAtCst": "2026-12-14 04:46",
+  "generatedAt": "2026-12-14T11:59:29.191Z",
+  "generatedAtCst": "2026-12-14 19:59",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
-    "fair": 2,
-    "job": 2025,
+    "fair": 1,
+    "job": 2033,
     "internship": 98
   },
-  "total": 2125
+  "total": 2132
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
@@ -2137,7 +2137,14 @@
     {"id":"job:a6190ce24f9b4675bb54f6c5320776ca","kind":"job","subtype":"招聘","title":"浙江省海港集团、宁波舟山港集团 2027年应届高校毕业生招聘","company":"浙江省海港投资运营集团有限公司","startMs":1796921939000,"endMs":1816963200000,"publishedMs":1796921939000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"宁波","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=a6190ce24f9b4675bb54f6c5320776ca","tags":[],"firstSeen":"2026-12-10T21:50:03.654Z"},
     {"id":"job:d06b0875a08a47ac8de6b2cacf5f7e65","kind":"job","subtype":"招聘","title":"上海正心谷投资管理有限公司2027年实习招聘","company":"上海正心谷投资管理有限公司","startMs":1796922295000,"endMs":1806422400000,"publishedMs":1796922295000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"上海","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=d06b0875a08a47ac8de6b2cacf5f7e65","tags":["金融/银行","实习"],"firstSeen":"2026-12-10T21:50:03.654Z"},
     {"id":"job:40b58e3884c74bb68b2891a6097fa75b","kind":"job","subtype":"招聘","title":"上海尚纷企业管理有限公司2026年校园招聘","company":"上海尚纷企业管理有限公司","startMs":1796922429000,"endMs":1801670400000,"publishedMs":1796922429000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"上海","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=40b58e3884c74bb68b2891a6097fa75b","tags":[],"firstSeen":"2026-12-10T21:50:03.654Z"},
-    {"id":"fair:34efe7e3f98b4df2b16e4092812a860a","kind":"fair","subtype":"宣讲会","title":"中国国际问题研究院招聘宣讲","company":"北京大学学生就业指导服务中心","startMs":1797228000000,"endMs":1797235200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":null,"city":"北京","views":133,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=34efe7e3f98b4df2b16e4092812a860a","tags":["国企/事业单位","教育/科研","宣讲"],"firstSeen":"2026-12-08T22:56:51.227Z"},
+    {"id":"job:6e5f96ad85394dd78a6178433bd181ce","kind":"job","subtype":"招聘","title":"国家气象信息中心2027年校园招聘","company":"国家气象信息中心","startMs":1797227187000,"endMs":1797436800000,"publishedMs":1797227187000,"location":"","nature":"其他事业单位","scale":"200人-500人","positions":8,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6e5f96ad85394dd78a6178433bd181ce","tags":[],"firstSeen":"2026-12-14T11:59:29.191Z"},
+    {"id":"job:f82c9dadb26d4e1e9058b90310fc809b","kind":"job","subtype":"招聘","title":"晓禾教育2026年秋季校园招聘","company":"晓禾教育科技（武汉）有限公司","startMs":1797227360000,"endMs":1812729600000,"publishedMs":1797227360000,"location":"","nature":"中等、初等教育单位","scale":"50人-100人","positions":5,"functions":[],"cohort":2026,"city":"武汉","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=f82c9dadb26d4e1e9058b90310fc809b","tags":["教育/科研"],"firstSeen":"2026-12-14T11:59:29.191Z"},
+    {"id":"job:916fb36f7d0e43b9aaca25e788a948af","kind":"job","subtype":"招聘","title":"中国人民保险集团股份有限公司2027年校园招聘","company":"前锦网络信息技术（上海）有限公司北京分公司","startMs":1797227441000,"endMs":1801324800000,"publishedMs":1797227441000,"location":"","nature":"国有企业","scale":"500-1000人","positions":1,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=916fb36f7d0e43b9aaca25e788a948af","tags":["互联网/科技","金融/银行"],"firstSeen":"2026-12-14T11:59:29.191Z"},
+    {"id":"job:868ecf605591417b8f6da8509dd1de33","kind":"job","subtype":"招聘","title":"宁夏工商职业技术大学2027年校园招聘","company":"深圳大学","startMs":1797227593000,"endMs":1812643200000,"publishedMs":1797227593000,"location":"","nature":"高等教育单位","scale":"500-1000人","positions":90,"functions":[],"cohort":2027,"city":"深圳","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=868ecf605591417b8f6da8509dd1de33","tags":["教育/科研"],"firstSeen":"2026-12-14T11:59:29.191Z"},
+    {"id":"job:447a280755f744b68d794c38920a92c5","kind":"job","subtype":"招聘","title":"上海第二工业大学（上海）2027年校园招聘","company":"上海第二工业大学（上海）","startMs":1797227646000,"endMs":1812643200000,"publishedMs":1797227646000,"location":"","nature":"高等教育单位","scale":"500-1000人","positions":90,"functions":[],"cohort":2027,"city":"上海","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=447a280755f744b68d794c38920a92c5","tags":["教育/科研"],"firstSeen":"2026-12-14T11:59:29.191Z"},
+    {"id":"job:04770ac510894f3b84257378038ca49f","kind":"job","subtype":"招聘","title":"绥化学院信息工程学院2027年校园招聘","company":"中共铜陵市委党校","startMs":1797227696000,"endMs":1812643200000,"publishedMs":1797227696000,"location":"","nature":"高等教育单位","scale":"200人-500人","positions":90,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=04770ac510894f3b84257378038ca49f","tags":["教育/科研"],"firstSeen":"2026-12-14T11:59:29.191Z"},
+    {"id":"job:4a0977342a5741e8a28154174b19d3de","kind":"job","subtype":"招聘","title":"四川电影电视学院2027年校园招聘","company":"闽南师范大学","startMs":1797227769000,"endMs":1812643200000,"publishedMs":1797227769000,"location":"","nature":"高等教育单位","scale":"500-1000人","positions":90,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=4a0977342a5741e8a28154174b19d3de","tags":["教育/科研","文化/传媒"],"firstSeen":"2026-12-14T11:59:29.191Z"},
+    {"id":"job:0ba18fc8b7e647c4a4772d60e739e96b","kind":"job","subtype":"招聘","title":"中国科学院成都文献情报中心2027年校园招聘","company":"厦门工学院","startMs":1797227880000,"endMs":1812643200000,"publishedMs":1797227880000,"location":"","nature":"高等教育单位","scale":"500-1000人","positions":90,"functions":[],"cohort":2027,"city":"厦门","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=0ba18fc8b7e647c4a4772d60e739e96b","tags":["教育/科研"],"firstSeen":"2026-12-14T11:59:29.191Z"},
     {"id":"fair:28d374d300a841629057c2c7e6f39e28","kind":"fair","subtype":"宣讲会","title":"华南师范大学附属中学2027年度校园宣讲","company":"华南师范大学附属中学","startMs":1797559200000,"endMs":1797568200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":318,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=28d374d300a841629057c2c7e6f39e28","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-05T00:31:32.179Z"}
   ]
 }
