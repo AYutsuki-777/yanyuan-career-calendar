@@ -1,17 +1,17 @@
 {
   "meta": {
-  "generatedAt": "2026-12-16T23:42:56.688Z",
-  "generatedAtCst": "2026-12-17 07:42",
+  "generatedAt": "2026-12-17T04:19:23.865Z",
+  "generatedAtCst": "2026-12-17 12:19",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
-    "fair": 4,
+    "fair": 3,
     "job": 2076,
     "internship": 101
   },
-  "total": 2181
+  "total": 2180
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
@@ -2191,9 +2191,8 @@
     {"id":"job:5a45107b5bc949ffb5b7aa07f5cdafa0","kind":"job","subtype":"招聘","title":"深圳市深鹏旅游发展有限公司2027校园招聘","company":"深圳市深鹏旅游发展有限公司","startMs":1797411399000,"endMs":1813075200000,"publishedMs":1797411399000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"深圳","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=5a45107b5bc949ffb5b7aa07f5cdafa0","tags":[],"firstSeen":"2026-12-16T16:36:54.555Z"},
     {"id":"job:878091fbc7bc4489877ea14c4dd9677e","kind":"job","subtype":"招聘","title":"深圳市深光明文旅产业发展有限公司2027校园招聘","company":"深圳市深光明文旅产业发展有限公司","startMs":1797411528000,"endMs":1813075200000,"publishedMs":1797411528000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"深圳","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=878091fbc7bc4489877ea14c4dd9677e","tags":["文化/传媒"],"firstSeen":"2026-12-16T16:36:54.555Z"},
     {"id":"job:5dd3dc6108a040c9ba5645995b5e744d","kind":"job","subtype":"招聘","title":"深圳市文旅产业发展有限公司2027校园招聘","company":"深圳市文旅产业发展有限公司","startMs":1797417397000,"endMs":1813075200000,"publishedMs":1797417397000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"深圳","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=5dd3dc6108a040c9ba5645995b5e744d","tags":["文化/传媒"],"firstSeen":"2026-12-16T16:36:54.555Z"},
-    {"id":"fair:da5c7f66d95341a7b13dc09199a9bb69","kind":"fair","subtype":"宣讲会","title":"五粮液集团下属普什集团2027届校园招聘宣讲会","company":"四川省宜宾普什集团有限公司","startMs":1797471000000,"endMs":1797478200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":373,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=da5c7f66d95341a7b13dc09199a9bb69","tags":["校招","宣讲"],"firstSeen":"2026-12-16T05:29:31.009Z"},
-    {"id":"fair:ed34756f1b3343ce915d8b7d4aa5fa05","kind":"fair","subtype":"宣讲会","title":"中证信息技术服务有限责任公司 2026年下半年公开招聘","company":"北京网聘咨询有限公司","startMs":1797505200000,"endMs":1797512400000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2026,"city":"北京","views":44,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=ed34756f1b3343ce915d8b7d4aa5fa05","tags":["互联网/科技","咨询/专业服务"],"firstSeen":"2026-12-16T16:36:54.555Z"},
-    {"id":"fair:890ec527dd2049b6ba6bd47525204a8f","kind":"fair","subtype":"宣讲会","title":"深圳实验学校面向2027年应届毕业生招聘教师宣讲会","company":"深圳实验学校","startMs":1797557400000,"endMs":1797564600000,"publishedMs":null,"location":"英杰交流中心第四会议室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"深圳","views":207,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=890ec527dd2049b6ba6bd47525204a8f","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-16T05:29:31.009Z"},
-    {"id":"fair:28d374d300a841629057c2c7e6f39e28","kind":"fair","subtype":"宣讲会","title":"华南师范大学附属中学2027年度校园宣讲","company":"华南师范大学附属中学","startMs":1797559200000,"endMs":1797568200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":667,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=28d374d300a841629057c2c7e6f39e28","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-05T00:31:32.179Z"}
+    {"id":"fair:ed34756f1b3343ce915d8b7d4aa5fa05","kind":"fair","subtype":"宣讲会","title":"中证信息技术服务有限责任公司 2026年下半年公开招聘","company":"北京网聘咨询有限公司","startMs":1797505200000,"endMs":1797512400000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2026,"city":"北京","views":80,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=ed34756f1b3343ce915d8b7d4aa5fa05","tags":["互联网/科技","咨询/专业服务"],"firstSeen":"2026-12-16T16:36:54.555Z"},
+    {"id":"fair:890ec527dd2049b6ba6bd47525204a8f","kind":"fair","subtype":"宣讲会","title":"深圳实验学校面向2027年应届毕业生招聘教师宣讲会","company":"深圳实验学校","startMs":1797557400000,"endMs":1797564600000,"publishedMs":null,"location":"英杰交流中心第四会议室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"深圳","views":299,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=890ec527dd2049b6ba6bd47525204a8f","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-16T05:29:31.009Z"},
+    {"id":"fair:28d374d300a841629057c2c7e6f39e28","kind":"fair","subtype":"宣讲会","title":"华南师范大学附属中学2027年度校园宣讲","company":"华南师范大学附属中学","startMs":1797559200000,"endMs":1797568200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":693,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=28d374d300a841629057c2c7e6f39e28","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-05T00:31:32.179Z"}
   ]
 }
