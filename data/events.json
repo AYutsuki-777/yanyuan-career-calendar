@@ -1,17 +1,17 @@
 {
   "meta": {
-  "generatedAt": "2026-12-18T03:39:27.288Z",
-  "generatedAtCst": "2026-12-18 11:39",
+  "generatedAt": "2026-12-18T11:52:57.787Z",
+  "generatedAtCst": "2026-12-18 19:52",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
-    "fair": 2,
+    "fair": 0,
     "job": 2079,
     "internship": 103
   },
-  "total": 2184
+  "total": 2182
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
@@ -2195,8 +2195,6 @@
     {"id":"job:4dc1789fed974e6386fa5a54beda4334","kind":"job","subtype":"招聘","title":"北京市海淀区教师进修学校附属实验学校2027年校园招聘","company":"北京市海淀区教师进修学校附属实验学校","startMs":1797483018000,"endMs":1812902400000,"publishedMs":1797483018000,"location":"","nature":"中等、初等教育单位","scale":"200人-500人","positions":5,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=4dc1789fed974e6386fa5a54beda4334","tags":["教育/科研"],"firstSeen":"2026-12-17T12:14:34.079Z"},
     {"id":"job:1e5e35239945416d98401931e7578422","kind":"internship","subtype":"实习","title":"ARC Group2027年春季实习招聘","company":"上海寰钛企业管理咨询有限公司","startMs":1797483247000,"endMs":1801411200000,"publishedMs":1797483247000,"location":"","nature":"外商投资企业","scale":"50人-100人","positions":1,"functions":[],"cohort":2027,"city":"上海","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=1e5e35239945416d98401931e7578422","tags":["咨询/专业服务","实习"],"firstSeen":"2026-12-17T12:14:34.079Z"},
     {"id":"job:d7a90df2c7ba49fc910eda3a9f2d559f","kind":"job","subtype":"招聘","title":"网联清算有限公司2027年度校园招聘","company":"北京网聘咨询有限公司","startMs":1797485423000,"endMs":1798992000000,"publishedMs":1797485423000,"location":"","nature":"国有企业","scale":"500-1000人","positions":10,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=d7a90df2c7ba49fc910eda3a9f2d559f","tags":["咨询/专业服务"],"firstSeen":"2026-12-17T12:14:34.079Z"},
-    {"id":"job:c0fef91adb6a4294842af59624cc3f5c","kind":"job","subtype":"招聘","title":"济南市天桥区黄河双语实验学校2027年校园招聘","company":"济南市天桥区黄河双语实验学校","startMs":1797485559000,"endMs":1812816000000,"publishedMs":1797485559000,"location":"","nature":"中等、初等教育单位","scale":"500-1000人","positions":10,"functions":[],"cohort":2027,"city":"济南","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=c0fef91adb6a4294842af59624cc3f5c","tags":[],"firstSeen":"2026-12-17T12:14:34.079Z"},
-    {"id":"fair:28d374d300a841629057c2c7e6f39e28","kind":"fair","subtype":"宣讲会","title":"华南师范大学附属中学2027年度校园宣讲","company":"华南师范大学附属中学","startMs":1797559200000,"endMs":1797568200000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"","views":813,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentFair/show?recruitmentFairId=28d374d300a841629057c2c7e6f39e28","tags":["教育/科研","宣讲"],"firstSeen":"2026-12-05T00:31:32.179Z"},
-    {"id":"fair:d590079fcee845e983d17ada43a4471a","kind":"fair","subtype":"宣讲会","title":"深圳市福田区公办学校面向2027年应届毕业生公开招聘教师","company":"北京大学学生就业指导服务中心","startMs":1797573600000,"endMs":1797580800000,"publishedMs":null,"location":"新太阳学生中心212室","nature":"","scale":"","positions":0,"functions":[],"cohort":2027,"city":"北京","views":26,"top":false,"url":"https://scc.pku.edu.cnhttps://mp.weixin.qq.com/s/FPx2UytJOj6wWHo0mvn0Kw","tags":["教育/科研"],"firstSeen":"2026-12-17T21:42:52.399Z"}
+    {"id":"job:c0fef91adb6a4294842af59624cc3f5c","kind":"job","subtype":"招聘","title":"济南市天桥区黄河双语实验学校2027年校园招聘","company":"济南市天桥区黄河双语实验学校","startMs":1797485559000,"endMs":1812816000000,"publishedMs":1797485559000,"location":"","nature":"中等、初等教育单位","scale":"500-1000人","positions":10,"functions":[],"cohort":2027,"city":"济南","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=c0fef91adb6a4294842af59624cc3f5c","tags":[],"firstSeen":"2026-12-17T12:14:34.079Z"}
   ]
 }
