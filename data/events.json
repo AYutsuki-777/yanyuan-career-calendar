@@ -1,17 +1,17 @@
 {
   "meta": {
-  "generatedAt": "2026-12-20T03:16:34.488Z",
-  "generatedAtCst": "2026-12-20 11:16",
+  "generatedAt": "2026-12-20T11:29:33.617Z",
+  "generatedAtCst": "2026-12-20 19:29",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
     "fair": 0,
-    "job": 2073,
+    "job": 2081,
     "internship": 99
   },
-  "total": 2172
+  "total": 2180
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
@@ -2185,6 +2185,14 @@
     {"id":"job:4dc1789fed974e6386fa5a54beda4334","kind":"job","subtype":"招聘","title":"北京市海淀区教师进修学校附属实验学校2027年校园招聘","company":"北京市海淀区教师进修学校附属实验学校","startMs":1797483018000,"endMs":1812902400000,"publishedMs":1797483018000,"location":"","nature":"中等、初等教育单位","scale":"200人-500人","positions":5,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=4dc1789fed974e6386fa5a54beda4334","tags":["教育/科研"],"firstSeen":"2026-12-17T12:14:34.079Z"},
     {"id":"job:1e5e35239945416d98401931e7578422","kind":"internship","subtype":"实习","title":"ARC Group2027年春季实习招聘","company":"上海寰钛企业管理咨询有限公司","startMs":1797483247000,"endMs":1801411200000,"publishedMs":1797483247000,"location":"","nature":"外商投资企业","scale":"50人-100人","positions":1,"functions":[],"cohort":2027,"city":"上海","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=1e5e35239945416d98401931e7578422","tags":["咨询/专业服务","实习"],"firstSeen":"2026-12-17T12:14:34.079Z"},
     {"id":"job:d7a90df2c7ba49fc910eda3a9f2d559f","kind":"job","subtype":"招聘","title":"网联清算有限公司2027年度校园招聘","company":"北京网聘咨询有限公司","startMs":1797485423000,"endMs":1798992000000,"publishedMs":1797485423000,"location":"","nature":"国有企业","scale":"500-1000人","positions":10,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=d7a90df2c7ba49fc910eda3a9f2d559f","tags":["咨询/专业服务"],"firstSeen":"2026-12-17T12:14:34.079Z"},
-    {"id":"job:c0fef91adb6a4294842af59624cc3f5c","kind":"job","subtype":"招聘","title":"济南市天桥区黄河双语实验学校2027年校园招聘","company":"济南市天桥区黄河双语实验学校","startMs":1797485559000,"endMs":1812816000000,"publishedMs":1797485559000,"location":"","nature":"中等、初等教育单位","scale":"500-1000人","positions":10,"functions":[],"cohort":2027,"city":"济南","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=c0fef91adb6a4294842af59624cc3f5c","tags":[],"firstSeen":"2026-12-17T12:14:34.079Z"}
+    {"id":"job:c0fef91adb6a4294842af59624cc3f5c","kind":"job","subtype":"招聘","title":"济南市天桥区黄河双语实验学校2027年校园招聘","company":"济南市天桥区黄河双语实验学校","startMs":1797485559000,"endMs":1812816000000,"publishedMs":1797485559000,"location":"","nature":"中等、初等教育单位","scale":"500-1000人","positions":10,"functions":[],"cohort":2027,"city":"济南","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=c0fef91adb6a4294842af59624cc3f5c","tags":[],"firstSeen":"2026-12-17T12:14:34.079Z"},
+    {"id":"job:26446c806aac4d60b016d4197d36916f","kind":"job","subtype":"招聘","title":"万向集团2027届秋季校园招聘","company":"万向集团公司","startMs":1797757720000,"endMs":1798560000000,"publishedMs":1797757720000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=26446c806aac4d60b016d4197d36916f","tags":["校招"],"firstSeen":"2026-12-20T11:29:33.617Z"},
+    {"id":"job:b9b5c3b89cd84e35afd4fd5590715dc7","kind":"job","subtype":"招聘","title":"陆军军医大学第二附属医院博士后全球招募","company":"北京南方国际人力资源顾问有限公司","startMs":1797757808000,"endMs":1803744000000,"publishedMs":1797757808000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":null,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=b9b5c3b89cd84e35afd4fd5590715dc7","tags":["教育/科研","医疗/生物","咨询/专业服务","博士","博士后"],"firstSeen":"2026-12-20T11:29:33.617Z"},
+    {"id":"job:4cdacf9eb5ac4640af8945bf87205b6f","kind":"job","subtype":"招聘","title":"天津优诺培优课外培训中心有限公司2026年校园招聘","company":"天津优诺培优课外培训中心有限公司","startMs":1797757868000,"endMs":1830182400000,"publishedMs":1797757868000,"location":"","nature":"个体工商户","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"天津","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=4cdacf9eb5ac4640af8945bf87205b6f","tags":[],"firstSeen":"2026-12-20T11:29:33.617Z"},
+    {"id":"job:154eacd3a72f4cc0ab517a9bbbfa825e","kind":"job","subtype":"招聘","title":"Loeb Smith Attorneys 2026年校园招聘","company":"Loeb Smith Attorneys","startMs":1797758043000,"endMs":1813420800000,"publishedMs":1797758043000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=154eacd3a72f4cc0ab517a9bbbfa825e","tags":[],"firstSeen":"2026-12-20T11:29:33.617Z"},
+    {"id":"job:3cc966b438104e31b196a77b4ad919f4","kind":"job","subtype":"招聘","title":"上海织裁者网络科技有限公司2026年校园招聘","company":"上海织裁者网络科技有限公司","startMs":1797758224000,"endMs":1828281600000,"publishedMs":1797758224000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":2026,"city":"上海","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=3cc966b438104e31b196a77b4ad919f4","tags":["互联网/科技"],"firstSeen":"2026-12-20T11:29:33.617Z"},
+    {"id":"job:81db9005a3db486f9f670c891c005b0b","kind":"job","subtype":"招聘","title":"北京中名国成会计师事务所（特殊普通合伙）2026年校园招聘","company":"北京中名国成会计师事务所（特殊普通合伙）","startMs":1797758326000,"endMs":1806422400000,"publishedMs":1797758326000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":["财务/审计"],"cohort":2026,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=81db9005a3db486f9f670c891c005b0b","tags":["金融/银行","咨询/专业服务"],"firstSeen":"2026-12-20T11:29:33.617Z"},
+    {"id":"job:f7c97388d29c48d58a6725bcc68040fd","kind":"job","subtype":"招聘","title":"深圳晓猴教育科技有限公司2027年校园招聘","company":"深圳晓猴教育科技有限公司","startMs":1797758380000,"endMs":1814284800000,"publishedMs":1797758380000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"深圳","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=f7c97388d29c48d58a6725bcc68040fd","tags":["教育/科研"],"firstSeen":"2026-12-20T11:29:33.617Z"},
+    {"id":"job:dcf3c2303cc64768b83af9b3191747df","kind":"job","subtype":"招聘","title":"永芯科技（北京）有限公司2027届校园招聘","company":"永芯科技（北京）有限公司","startMs":1797758440000,"endMs":1814284800000,"publishedMs":1797758440000,"location":"","nature":"国有企业","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=dcf3c2303cc64768b83af9b3191747df","tags":["校招"],"firstSeen":"2026-12-20T11:29:33.617Z"}
   ]
 }
