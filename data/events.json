@@ -1,15 +1,15 @@
 {
   "meta": {
-  "generatedAt": "2026-12-24T13:05:06.453Z",
-  "generatedAtCst": "2026-12-24 21:05",
+  "generatedAt": "2026-12-24T22:25:28.408Z",
+  "generatedAtCst": "2026-12-25 06:25",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
     "fair": 0,
-    "job": 2119,
-    "internship": 99
+    "job": 2118,
+    "internship": 100
   },
   "total": 2218
 },
@@ -2047,7 +2047,6 @@
     {"id":"job:08846afc9e4d4749a135ee37867283ac","kind":"job","subtype":"招聘","title":"人大附中北京经济技术开发区学校2027年校园招聘","company":"人大附中北京经济技术开发区学校","startMs":1796442372000,"endMs":1811865600000,"publishedMs":1796442372000,"location":"","nature":"中等、初等教育单位","scale":"500-1000人","positions":10,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=08846afc9e4d4749a135ee37867283ac","tags":[],"firstSeen":"2026-12-05T15:03:23.995Z"},
     {"id":"job:73fb09582a6146ecbe41873285763dc8","kind":"job","subtype":"招聘","title":"灵岩创世（北京）管理咨询有限公司2027年校园招聘","company":"灵岩创世（北京）管理咨询有限公司","startMs":1796442457000,"endMs":1811865600000,"publishedMs":1796442457000,"location":"","nature":"其他(含社会组织、国际组织等)","scale":"10人-50人","positions":1,"functions":["咨询/战略"],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=73fb09582a6146ecbe41873285763dc8","tags":["咨询/专业服务"],"firstSeen":"2026-12-05T15:03:23.995Z"},
     {"id":"job:1e5fda5b8ee04959b8afd51114756547","kind":"job","subtype":"招聘","title":"成都市规划设计研究院 （成都市天府公园城市研究院） （成都市新产业新业态规划和政策研究中心） 2026年度公开招聘简章","company":"北京网聘咨询有限公司","startMs":1796442601000,"endMs":1811865600000,"publishedMs":1796442601000,"location":"","nature":"国有企业","scale":"500-1000人","positions":3,"functions":[],"cohort":2026,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=1e5fda5b8ee04959b8afd51114756547","tags":["国企/事业单位","咨询/专业服务"],"firstSeen":"2026-12-05T15:03:23.995Z"},
-    {"id":"job:1cb0ea49113042879c85c961b5ffa26d","kind":"job","subtype":"招聘","title":"国家外汇管理局中央外汇业务中心2027年度秋季招聘","company":"前锦网络信息技术（上海）有限公司北京分公司","startMs":1796443150000,"endMs":1798128000000,"publishedMs":1796443150000,"location":"","nature":"其他事业单位","scale":"500-1000人","positions":7,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=1cb0ea49113042879c85c961b5ffa26d","tags":["互联网/科技"],"firstSeen":"2026-12-10T21:50:03.654Z"},
     {"id":"job:375e64721dbf4d55a4500a6efa306801","kind":"job","subtype":"招聘","title":"福建省建筑科学研究院2027校园招聘","company":"福建省建筑科学研究院","startMs":1796452764000,"endMs":1812124800000,"publishedMs":1796452764000,"location":"","nature":"科研设计单位","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=375e64721dbf4d55a4500a6efa306801","tags":["国企/事业单位"],"firstSeen":"2026-12-05T15:03:23.995Z"},
     {"id":"job:cf3cb41343764b33a1ab1f292c5df730","kind":"job","subtype":"招聘","title":"浙江绿源电动车有限公司2027校园招聘","company":"浙江绿源电动车有限公司","startMs":1796452946000,"endMs":1809100800000,"publishedMs":1796452946000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":0,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=cf3cb41343764b33a1ab1f292c5df730","tags":[],"firstSeen":"2026-12-05T15:03:23.995Z"},
     {"id":"job:69a24932b429446f8196ce0bd79a33b5","kind":"job","subtype":"招聘","title":"西安高新第一中学2027年校园招聘","company":"西安高新第一中学","startMs":1796454075000,"endMs":1811865600000,"publishedMs":1796454075000,"location":"","nature":"中等、初等教育单位","scale":"","positions":15,"functions":[],"cohort":2027,"city":"西安","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=69a24932b429446f8196ce0bd79a33b5","tags":["教育/科研"],"firstSeen":"2026-12-05T15:03:23.995Z"},
@@ -2231,6 +2230,7 @@
     {"id":"job:5d3bf7b57f5a47e2afd11712e3034b73","kind":"job","subtype":"招聘","title":"佛山市顺德区第一中学2027年校园招聘","company":"佛山市顺德区第一中学","startMs":1798083680000,"endMs":1798992000000,"publishedMs":1798083680000,"location":"","nature":"中等、初等教育单位","scale":"1000人以上","positions":2,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=5d3bf7b57f5a47e2afd11712e3034b73","tags":["教育/科研"],"firstSeen":"2026-12-24T04:35:47.154Z"},
     {"id":"job:5f7a739127f44fbf9c2f69bb4bfd6ea2","kind":"job","subtype":"招聘","title":"方田教育2027届校园招聘","company":"合肥我们方田教育科技有限公司","startMs":1798083980000,"endMs":1814371200000,"publishedMs":1798083980000,"location":"","nature":"其他(含社会组织、国际组织等)","scale":"500-1000人","positions":4,"functions":[],"cohort":2027,"city":"合肥","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=5f7a739127f44fbf9c2f69bb4bfd6ea2","tags":["教育/科研","校招"],"firstSeen":"2026-12-24T04:35:47.154Z"},
     {"id":"job:3683072446eb4f81ba155f03e4f635de","kind":"job","subtype":"招聘","title":"晓禾教育2027届秋季校园招聘","company":"晓禾教育科技（武汉）有限公司","startMs":1798083999000,"endMs":1813420800000,"publishedMs":1798083999000,"location":"","nature":"中等、初等教育单位","scale":"50人-100人","positions":5,"functions":[],"cohort":2027,"city":"武汉","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=3683072446eb4f81ba155f03e4f635de","tags":["教育/科研","校招"],"firstSeen":"2026-12-24T04:35:47.154Z"},
-    {"id":"job:fa35b021b9cf4faa97084eea74801314","kind":"job","subtype":"招聘","title":"火光课堂教育科技（重庆）有限公司2027年校园招聘","company":"火光课堂教育科技（重庆）有限公司","startMs":1798084198000,"endMs":1813593600000,"publishedMs":1798084198000,"location":"","nature":"其他企业(含民营企业等)","scale":"200人-500人","positions":2,"functions":[],"cohort":2027,"city":"重庆","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=fa35b021b9cf4faa97084eea74801314","tags":["教育/科研"],"firstSeen":"2026-12-24T04:35:47.154Z"}
+    {"id":"job:fa35b021b9cf4faa97084eea74801314","kind":"job","subtype":"招聘","title":"火光课堂教育科技（重庆）有限公司2027年校园招聘","company":"火光课堂教育科技（重庆）有限公司","startMs":1798084198000,"endMs":1813593600000,"publishedMs":1798084198000,"location":"","nature":"其他企业(含民营企业等)","scale":"200人-500人","positions":2,"functions":[],"cohort":2027,"city":"重庆","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=fa35b021b9cf4faa97084eea74801314","tags":["教育/科研"],"firstSeen":"2026-12-24T04:35:47.154Z"},
+    {"id":"job:6629d4b312f842e2843fabe20abf5e48","kind":"internship","subtype":"实习","title":"桥水（中国）投资管理有限公司2027年校园招聘","company":"桥水（中国）投资管理有限公司","startMs":1798093171000,"endMs":1803484800000,"publishedMs":1798093171000,"location":"","nature":"外商投资企业","scale":"50人-100人","positions":4,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6629d4b312f842e2843fabe20abf5e48","tags":["金融/银行"],"firstSeen":"2026-12-24T22:25:28.408Z"}
   ]
 }
