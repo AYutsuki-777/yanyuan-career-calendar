@@ -1,17 +1,17 @@
 {
   "meta": {
-  "generatedAt": "2026-12-28T15:22:46.884Z",
-  "generatedAtCst": "2026-12-28 23:22",
+  "generatedAt": "2026-12-29T01:25:33.140Z",
+  "generatedAtCst": "2026-12-29 09:25",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
     "fair": 0,
-    "job": 2109,
+    "job": 2107,
     "internship": 100
   },
-  "total": 2209
+  "total": 2207
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
@@ -140,7 +140,6 @@
     {"id":"job:865d8434884e442095dcbb4014368552","kind":"job","subtype":"招聘","title":"东风汽车集团有限公司研发总院2026年校园宣讲会","company":"东风汽车集团有限公司","startMs":1787732661000,"endMs":1798646400000,"publishedMs":1787732661000,"location":"","nature":"国有企业","scale":"500-1000人","positions":500,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=865d8434884e442095dcbb4014368552","tags":["制造/能源","宣讲"],"functions":["技术/研发"],"cohort":2026,"city":""},
     {"id":"job:ed39b417d6234d8baf841b36a258ac99","kind":"job","subtype":"招聘","title":"美团食杂零售2027 届校园招聘","company":"北京三快在线科技有限公司","startMs":1787732765000,"endMs":1798646400000,"publishedMs":1787732765000,"location":"","nature":"外商投资企业","scale":"500-1000人","positions":1,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=ed39b417d6234d8baf841b36a258ac99","tags":["互联网/科技","快消/零售","校招"],"functions":[],"cohort":2027,"city":"北京"},
     {"id":"job:f106fdb9164e40a091075d30afccd3f4","kind":"job","subtype":"招聘","title":"海尔智家 2027 年秋季招聘","company":"海尔智家股份有限公司","startMs":1787732774000,"endMs":1798646400000,"publishedMs":1787732774000,"location":"","nature":"外商投资企业","scale":"500-1000人","positions":60,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=f106fdb9164e40a091075d30afccd3f4","tags":[],"functions":[],"cohort":2027,"city":""},
-    {"id":"job:e09aa545087f4113a1be8b77a3f32895","kind":"job","subtype":"招聘","title":"网易游戏雷火2027届秋季校园招聘宣讲会","company":"前锦网络信息技术（上海）有限公司北京分公司","startMs":1787755432000,"endMs":1798473600000,"publishedMs":1787755432000,"location":"","nature":"外商投资企业","scale":"500-1000人","positions":79,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=e09aa545087f4113a1be8b77a3f32895","tags":["互联网/科技","校招","宣讲"],"functions":[],"cohort":2027,"city":"北京"},
     {"id":"job:371dfbafd3964410ae06b3e5e926fd7b","kind":"job","subtype":"招聘","title":"中国人民保险集团2027届校园招聘宣讲&双选会","company":"北京网聘咨询有限公司","startMs":1787755498000,"endMs":1808582400000,"publishedMs":1787755498000,"location":"","nature":"国有企业","scale":"500-1000人","positions":2000,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=371dfbafd3964410ae06b3e5e926fd7b","tags":["金融/银行","咨询/专业服务","校招","宣讲"],"functions":[],"cohort":2027,"city":"北京"},
     {"id":"job:436abc11da414b05a9b5379a64ed5d93","kind":"job","subtype":"招聘","title":"滴滴2027届校园招聘宣讲会","company":"北京嘀嘀无限科技发展有限公司","startMs":1787755562000,"endMs":1798646400000,"publishedMs":1787755562000,"location":"","nature":"外商投资企业","scale":"500-1000人","positions":165,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=436abc11da414b05a9b5379a64ed5d93","tags":["互联网/科技","校招","宣讲"],"functions":[],"cohort":2027,"city":"北京"},
     {"id":"job:f044d268c41341f08858c1a12374eaeb","kind":"job","subtype":"招聘","title":"白云深处，与你同行——云深处科技2027全球校园招聘","company":"杭州云深处科技股份有限公司","startMs":1787755647000,"endMs":1803225600000,"publishedMs":1787755647000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":10,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=f044d268c41341f08858c1a12374eaeb","tags":[],"functions":[],"cohort":2027,"city":"杭州"},
@@ -189,7 +188,6 @@
     {"id":"job:2ee0a97fcf934e39b607666b4292bb83","kind":"internship","subtype":"实习","title":"淡马锡 2027 投资实习生计划（中国）","company":"淡联投资咨询（上海）有限公司","startMs":1787760049000,"endMs":1803139200000,"publishedMs":1787760049000,"location":"","nature":"外商投资企业","scale":"500-1000人","positions":6,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=2ee0a97fcf934e39b607666b4292bb83","tags":["咨询/专业服务","实习"],"functions":[],"cohort":2027,"city":"上海"},
     {"id":"job:2955649d003548698df02956bc5d348a","kind":"job","subtype":"招聘","title":"星环科技2027届校园招聘简章","company":"前锦网络信息技术（上海）有限公司北京分公司","startMs":1787760782000,"endMs":1798646400000,"publishedMs":1787760782000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":7,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=2955649d003548698df02956bc5d348a","tags":["互联网/科技","校招"],"functions":[],"cohort":2027,"city":"北京"},
     {"id":"job:ca1ad7deb25b4c8b874eee81aa64606e","kind":"job","subtype":"招聘","title":"南方基金2027届金融科技专场招聘","company":"南方基金管理股份有限公司","startMs":1787761352000,"endMs":1803139200000,"publishedMs":1787761352000,"location":"","nature":"其他企业(含民营企业等)","scale":"1000人以上","positions":12,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=ca1ad7deb25b4c8b874eee81aa64606e","tags":["金融/银行","校招"],"functions":[],"cohort":2027,"city":""},
-    {"id":"job:7a887bc7500d478a9ae25a975a325960","kind":"job","subtype":"招聘","title":"网易（杭州）网络有限公司2026年校园招聘","company":"网易（杭州）网络有限公司","startMs":1787761936000,"endMs":1798473600000,"publishedMs":1787761936000,"location":"","nature":"外商投资企业","scale":"1000人以上","positions":79,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=7a887bc7500d478a9ae25a975a325960","tags":["互联网/科技"],"functions":[],"cohort":2026,"city":"杭州"},
     {"id":"job:3e7c4eca5b704f8f8a3caefae4e368a0","kind":"job","subtype":"招聘","title":"南京国兆光电科技有限公司2026年校园招聘","company":"南京国兆光电科技有限公司","startMs":1787761958000,"endMs":1803139200000,"publishedMs":1787761958000,"location":"","nature":"国有企业","scale":"100人-200人","positions":6,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=3e7c4eca5b704f8f8a3caefae4e368a0","tags":[],"functions":[],"cohort":2026,"city":"南京"},
     {"id":"job:26d807cece5c4e52b6966713c536f8b7","kind":"job","subtype":"招聘","title":"苏州科达科技股份有限公司 2027届校园招聘简章","company":"苏州科达科技股份有限公司","startMs":1787762003000,"endMs":1809014400000,"publishedMs":1787762003000,"location":"","nature":"其他企业(含民营企业等)","scale":"1000人以上","positions":20,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=26d807cece5c4e52b6966713c536f8b7","tags":["校招"],"functions":[],"cohort":2027,"city":"苏州"},
     {"id":"job:fe3c1a08a2e5417098056c1f8d3ea0a0","kind":"job","subtype":"招聘","title":"北京市丰台区外国语学校2026年秋季教师招聘","company":"北京市丰台区外国语学校","startMs":1787762517000,"endMs":1802361600000,"publishedMs":1787762517000,"location":"","nature":"中等、初等教育单位","scale":"100人-200人","positions":17,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=fe3c1a08a2e5417098056c1f8d3ea0a0","tags":["教育/科研"],"functions":[],"cohort":2026,"city":"北京"},
