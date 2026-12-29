@@ -1,17 +1,17 @@
 {
   "meta": {
-  "generatedAt": "2026-12-29T01:25:33.140Z",
-  "generatedAtCst": "2026-12-29 09:25",
+  "generatedAt": "2026-12-29T14:25:16.873Z",
+  "generatedAtCst": "2026-12-29 22:25",
   "source": "https://scc.pku.edu.cn",
   "sourceName": "北京大学学生就业指导服务中心",
   "note": "非官方页面，数据自动同步自就业网公开列表，请以原文为准。",
   "firstRun": false,
   "counts": {
     "fair": 0,
-    "job": 2107,
+    "job": 2109,
     "internship": 100
   },
-  "total": 2207
+  "total": 2209
 },
   "items": [
     {"id":"job:60c60f9a9a6a4fc5ab5cdc27d8d21cc0","kind":"internship","subtype":"实习","title":"北京燕园动力资本管理有限公司2026年投资实习生招聘","company":"北京燕园动力资本管理有限公司","startMs":1781054688000,"endMs":1812384000000,"publishedMs":1781054688000,"location":"","nature":"其他企业(含民营企业等)","scale":"","positions":2,"views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=60c60f9a9a6a4fc5ab5cdc27d8d21cc0","tags":["金融/银行","实习"],"functions":[],"cohort":2026,"city":"北京"},
@@ -2220,6 +2220,8 @@
     {"id":"job:5f7a739127f44fbf9c2f69bb4bfd6ea2","kind":"job","subtype":"招聘","title":"方田教育2027届校园招聘","company":"合肥我们方田教育科技有限公司","startMs":1798083980000,"endMs":1814371200000,"publishedMs":1798083980000,"location":"","nature":"其他(含社会组织、国际组织等)","scale":"500-1000人","positions":4,"functions":[],"cohort":2027,"city":"合肥","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=5f7a739127f44fbf9c2f69bb4bfd6ea2","tags":["教育/科研","校招"],"firstSeen":"2026-12-24T04:35:47.154Z"},
     {"id":"job:3683072446eb4f81ba155f03e4f635de","kind":"job","subtype":"招聘","title":"晓禾教育2027届秋季校园招聘","company":"晓禾教育科技（武汉）有限公司","startMs":1798083999000,"endMs":1813420800000,"publishedMs":1798083999000,"location":"","nature":"中等、初等教育单位","scale":"50人-100人","positions":5,"functions":[],"cohort":2027,"city":"武汉","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=3683072446eb4f81ba155f03e4f635de","tags":["教育/科研","校招"],"firstSeen":"2026-12-24T04:35:47.154Z"},
     {"id":"job:fa35b021b9cf4faa97084eea74801314","kind":"job","subtype":"招聘","title":"火光课堂教育科技（重庆）有限公司2027年校园招聘","company":"火光课堂教育科技（重庆）有限公司","startMs":1798084198000,"endMs":1813593600000,"publishedMs":1798084198000,"location":"","nature":"其他企业(含民营企业等)","scale":"200人-500人","positions":2,"functions":[],"cohort":2027,"city":"重庆","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=fa35b021b9cf4faa97084eea74801314","tags":["教育/科研"],"firstSeen":"2026-12-24T04:35:47.154Z"},
-    {"id":"job:6629d4b312f842e2843fabe20abf5e48","kind":"internship","subtype":"实习","title":"桥水（中国）投资管理有限公司2027年校园招聘","company":"桥水（中国）投资管理有限公司","startMs":1798093171000,"endMs":1803484800000,"publishedMs":1798093171000,"location":"","nature":"外商投资企业","scale":"50人-100人","positions":4,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6629d4b312f842e2843fabe20abf5e48","tags":["金融/银行"],"firstSeen":"2026-12-24T22:25:28.408Z"}
+    {"id":"job:6629d4b312f842e2843fabe20abf5e48","kind":"internship","subtype":"实习","title":"桥水（中国）投资管理有限公司2027年校园招聘","company":"桥水（中国）投资管理有限公司","startMs":1798093171000,"endMs":1803484800000,"publishedMs":1798093171000,"location":"","nature":"外商投资企业","scale":"50人-100人","positions":4,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=6629d4b312f842e2843fabe20abf5e48","tags":["金融/银行"],"firstSeen":"2026-12-24T22:25:28.408Z"},
+    {"id":"job:ad7c8a55186e4ba08be9d5e3456d6928","kind":"job","subtype":"招聘","title":"中建八局第三建设有限公司2027年校园招聘","company":"中建八局第三建设有限公司","startMs":1798534245000,"endMs":1814284800000,"publishedMs":1798534245000,"location":"","nature":"国有企业","scale":"500-1000人","positions":7,"functions":[],"cohort":2027,"city":"","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=ad7c8a55186e4ba08be9d5e3456d6928","tags":["国企/事业单位"],"firstSeen":"2026-12-29T14:25:16.873Z"},
+    {"id":"job:41a47fef31c84563962870845f895a5b","kind":"job","subtype":"招聘","title":"北京展心展力信息科技有限公司2027年校园招聘","company":"北京展心展力信息科技有限公司","startMs":1798538369000,"endMs":1813593600000,"publishedMs":1798538369000,"location":"","nature":"其他企业(含民营企业等)","scale":"500-1000人","positions":2,"functions":[],"cohort":2027,"city":"北京","views":0,"top":false,"url":"https://scc.pku.edu.cn/f/recruitmentinfo/show?recruitmentId=41a47fef31c84563962870845f895a5b","tags":[],"firstSeen":"2026-12-29T14:25:16.873Z"}
   ]
 }
